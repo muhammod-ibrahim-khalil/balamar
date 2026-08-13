@@ -1,0 +1,4 @@
+{
+  "mappings": ["/content/pure-bal/:/"],
+  "includes": ["/content/pure-bal/"]
+}
